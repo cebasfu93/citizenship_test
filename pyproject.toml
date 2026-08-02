@@ -1,0 +1,10 @@
+[project]
+name = "citizenship-test"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+    "streamlit>=1.35.0",
+]
+
+[tool.uv]
+dev-dependencies = []

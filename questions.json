@@ -1,0 +1,2882 @@
+[
+  {
+    "question": "Når begynner barn normalt på grunnskolen i Norge?",
+    "wrong_answers": [
+      "Det året de fyller 5 år",
+      "Det året de fyller 7 år"
+    ],
+    "correct_answer": "Det året de fyller 6 år"
+  },
+  {
+    "question": "Hvor lenge varer grunnskolen i Norge?",
+    "wrong_answers": [
+      "9 år",
+      "11 år"
+    ],
+    "correct_answer": "10 år"
+  },
+  {
+    "question": "Hvem har hovedansvaret for oppdragelsen av barnet?",
+    "wrong_answers": [
+      "Skolen",
+      "Kommunen"
+    ],
+    "correct_answer": "Foreldrene"
+  },
+  {
+    "question": "Når er søknadsfristen for videregående skole normalt?",
+    "wrong_answers": [
+      "1. januar",
+      "1. juni"
+    ],
+    "correct_answer": "1. mars"
+  },
+  {
+    "question": "Hva betyr livslang læring?",
+    "wrong_answers": [
+      "At man må gå på skole hele livet",
+      "At alle må ta høyere utdanning"
+    ],
+    "correct_answer": "At vi lærer gjennom hele livet"
+  },
+  {
+    "question": "Hvilken lov regulerer blant annet arbeidstid og arbeidsmiljø?",
+    "wrong_answers": [
+      "Ferieloven",
+      "Opplæringsloven"
+    ],
+    "correct_answer": "Arbeidsmiljøloven"
+  },
+  {
+    "question": "Hva skjer dersom en arbeidstaker jobber svart?",
+    "wrong_answers": [
+      "Det er lov dersom arbeidsgiveren godkjenner det",
+      "Man slipper å betale skatt"
+    ],
+    "correct_answer": "Det er ulovlig og både arbeidsgiver og arbeidstaker kan straffes"
+  },
+  {
+    "question": "Omtrent hvor stor del av statsbudsjettet forvalter NAV?",
+    "wrong_answers": [
+      "En tidel",
+      "Halvparten"
+    ],
+    "correct_answer": "En tredel"
+  },
+  {
+    "question": "Hva er bruttolønn?",
+    "wrong_answers": [
+      "Lønn etter skatt",
+      "Lønn inkludert feriepenger"
+    ],
+    "correct_answer": "Lønn før skatt"
+  },
+  {
+    "question": "Hvor finner man de fleste jobbene i Norge i dag?",
+    "wrong_answers": [
+      "Jordbruk",
+      "Industrien"
+    ],
+    "correct_answer": "Serviceyrker"
+  },
+  {
+    "question": "Hva betyr kildekritikk?",
+    "wrong_answers": [
+      "Å lese så mange kilder som mulig",
+      "Å bare bruke bøker"
+    ],
+    "correct_answer": "Å vurdere om informasjonen er troverdig"
+  },
+  {
+    "question": "Hva beskytter personvern?",
+    "wrong_answers": [
+      "Retten til å eie bolig",
+      "Retten til gratis internett"
+    ],
+    "correct_answer": "Retten til å bestemme over egne personopplysninger"
+  },
+  {
+    "question": "Hvor lenge kan introduksjonsprogrammet vare?",
+    "wrong_answers": [
+      "Maksimalt 6 måneder",
+      "Alltid 5 år"
+    ],
+    "correct_answer": "Mellom 3 måneder og 3 år"
+  },
+  {
+    "question": "Hva er hovedmålet med introduksjonsprogrammet?",
+    "wrong_answers": [
+      "Å gi gratis bolig",
+      "Å skaffe alle fast jobb"
+    ],
+    "correct_answer": "Å lære deltakerne norsk og forberede dem på arbeid eller utdanning"
+  },
+  {
+    "question": "Fra hvilken alder skal barnets mening tillegges stor vekt?",
+    "wrong_answers": [
+      "10 år",
+      "15 år"
+    ],
+    "correct_answer": "12 år"
+  },
+  {
+    "question": "Hvem har plikt til å melde fra til barnevernet dersom de mistenker vold mot barn?",
+    "wrong_answers": [
+      "Bare foreldrene",
+      "Bare politiet"
+    ],
+    "correct_answer": "Alle som arbeider med barn"
+  },
+  {
+    "question": "Hva betyr individualistisk kultur?",
+    "wrong_answers": [
+      "Gruppen er viktigst",
+      "Familien bestemmer alt"
+    ],
+    "correct_answer": "Individet står i sentrum"
+  },
+  {
+    "question": "Hva er kontantstøtte?",
+    "wrong_answers": [
+      "Støtte til alle barn under 18 år",
+      "Støtte til studenter"
+    ],
+    "correct_answer": "Støtte til foreldre med barn mellom ett og to år som ikke går i barnehage"
+  },
+  {
+    "question": "Hvilket telefonnummer ringer du til legevakten?",
+    "wrong_answers": [
+      "110",
+      "113"
+    ],
+    "correct_answer": "116 117"
+  },
+  {
+    "question": "Hvem har rett til gratis tolk hos legen dersom de ikke forstår legen?",
+    "wrong_answers": [
+      "Bare flyktninger",
+      "Ingen"
+    ],
+    "correct_answer": "Pasienter som trenger det"
+  },
+  {
+    "question": "Hvor mye betaler personer mellom 18 og 24 år normalt hos den offentlige tannhelsetjenesten?",
+    "wrong_answers": [
+      "Ingenting",
+      "Full pris"
+    ],
+    "correct_answer": "25 % av kostnaden"
+  },
+  {
+    "question": "Hva er nettoinntekt?",
+    "wrong_answers": [
+      "Inntekt før skatt",
+      "All inntekt før utgifter"
+    ],
+    "correct_answer": "Inntekt etter skatt"
+  },
+  {
+    "question": "Hvor stor egenkapital er hovedregelen at man må ha ved kjøp av bolig?",
+    "wrong_answers": [
+      "5 %",
+      "10 %"
+    ],
+    "correct_answer": "15 %"
+  },
+  {
+    "question": "Hvem er Norges statsoverhode?",
+    "wrong_answers": [
+      "Statsministeren",
+      "Presidenten i Stortinget"
+    ],
+    "correct_answer": "Kong Harald"
+  },
+  {
+    "question": "Hva heter Norges lengste elv?",
+    "wrong_answers": [
+      "Drammenselva",
+      "Numedalslågen"
+    ],
+    "correct_answer": "Glomma"
+  },
+  {
+    "question": "Hvilket skriftspråk laget Ivar Aasen med utgangspunkt i norske dialekter?",
+    "wrong_answers": [
+      "Bokmål",
+      "Samisk"
+    ],
+    "correct_answer": "Nynorsk"
+  },
+  {
+    "question": "Hvem ble Norges konge etter unionsoppløsningen i 1905?",
+    "wrong_answers": [
+      "Olav V",
+      "Harald V"
+    ],
+    "correct_answer": "Haakon VII"
+  },
+  {
+    "question": "Når ble Norge okkupert av Tyskland under andre verdenskrig?",
+    "wrong_answers": [
+      "17. mai 1814",
+      "8. mai 1945"
+    ],
+    "correct_answer": "9. april 1940"
+  },
+  {
+    "question": "Hvor mange medlemmer har Stortinget?",
+    "wrong_answers": [
+      "150",
+      "181"
+    ],
+    "correct_answer": "169"
+  },
+  {
+    "question": "Hvem vedtar lover i Norge?",
+    "wrong_answers": [
+      "Regjeringen",
+      "Kongen alene"
+    ],
+    "correct_answer": "Stortinget"
+  },
+  {
+    "question": "Hvor lenge kan man telte på samme sted i utmark uten grunneierens tillatelse?",
+    "wrong_answers": [
+      "Ett døgn",
+      "En uke"
+    ],
+    "correct_answer": "To døgn"
+  },
+  {
+    "question": "Hva er målet med FNs bærekraftsmål?",
+    "wrong_answers": [
+      "Å øke oljeproduksjonen",
+      "Å gjøre alle land medlemmer av FN"
+    ],
+    "correct_answer": "Å utrydde fattigdom, redusere ulikhet og bekjempe klimaendringer"
+  },
+  {
+    "question": "Hvilke karakterer brukes for orden og oppførsel på ungdomsskolen?",
+    "wrong_answers": [
+      "Bestått, ikke bestått og stryk",
+      "A, B og C"
+    ],
+    "correct_answer": "God, nokså god og lite god"
+  },
+  {
+    "question": "Hva avgjør hvilken videregående skole en elev kan komme inn på?",
+    "wrong_answers": [
+      "Foreldrenes inntekt",
+      "Hvor langt eleven bor fra skolen"
+    ],
+    "correct_answer": "Karakterene fra 10. klasse"
+  },
+  {
+    "question": "Hva er realkompetanse?",
+    "wrong_answers": [
+      "Vitnemål fra universitet",
+      "Arbeidserfaring dokumentert med arbeidskontrakt"
+    ],
+    "correct_answer": "Kunnskap og ferdigheter som kan være vanskelige å dokumentere"
+  },
+  {
+    "question": "Hvor lang tid har de fleste til å fullføre norskopplæringen?",
+    "wrong_answers": [
+      "1 år",
+      "5 år"
+    ],
+    "correct_answer": "3 år"
+  },
+  {
+    "question": "Hva kan ansatte gjøre dersom en fagforening og arbeidsgiver ikke blir enige?",
+    "wrong_answers": [
+      "Si opp alle ansatte",
+      "Nekte å betale skatt"
+    ],
+    "correct_answer": "Gå ut i streik"
+  },
+  {
+    "question": "Hvor mange ukers ferie har arbeidstakere minst krav på etter ferieloven?",
+    "wrong_answers": [
+      "3 uker",
+      "6 uker"
+    ],
+    "correct_answer": "Fire uker og én dag"
+  },
+  {
+    "question": "Hva er den vanligste måten å få jobb på i Norge?",
+    "wrong_answers": [
+      "Gjennom TV-reklame",
+      "Ved loddtrekning"
+    ],
+    "correct_answer": "Gjennom nettverk og kontakter"
+  },
+  {
+    "question": "Hva er et viktig spørsmål når man vurderer en kilde?",
+    "wrong_answers": [
+      "Hvor lang teksten er",
+      "Hvilken skrifttype som er brukt"
+    ],
+    "correct_answer": "Om forfatteren kan ha en egen agenda"
+  },
+  {
+    "question": "Hva er ikke tillatt å publisere selv om Norge har ytringsfrihet?",
+    "wrong_answers": [
+      "Politiske meninger",
+      "Kritikk av myndighetene"
+    ],
+    "correct_answer": "Rasistiske eller diskriminerende ytringer"
+  },
+  {
+    "question": "Hvem kan arbeide i Norge uten oppholdstillatelse, men må registrere seg hos politiet?",
+    "wrong_answers": [
+      "Alle utlendinger",
+      "Bare flyktninger"
+    ],
+    "correct_answer": "Borgere fra EU- og EØS-land"
+  },
+  {
+    "question": "Hva får deltakere i introduksjonsprogrammet?",
+    "wrong_answers": [
+      "Gratis bolig",
+      "Fast jobb"
+    ],
+    "correct_answer": "Økonomisk støtte"
+  },
+  {
+    "question": "Når kan et barn selv bestemme i saker som gjelder utdanning?",
+    "wrong_answers": [
+      "Når barnet fyller 12 år",
+      "Når barnet fyller 18 år"
+    ],
+    "correct_answer": "Når barnet fyller 15 år"
+  },
+  {
+    "question": "Hva er hovedoppgaven til barnevernet?",
+    "wrong_answers": [
+      "Å straffe foreldre",
+      "Å avgjøre skilsmisser"
+    ],
+    "correct_answer": "Å sikre at barn og unge har en trygg oppvekst"
+  },
+  {
+    "question": "Hva betyr kollektivistisk kultur?",
+    "wrong_answers": [
+      "Individets ønsker kommer alltid først",
+      "Alle bestemmer bare over seg selv"
+    ],
+    "correct_answer": "Gruppen er viktigere enn individet"
+  },
+  {
+    "question": "Hva er et vanlig trekk ved den første fasen etter å ha flyttet til et nytt land?",
+    "wrong_answers": [
+      "Sterk hjemlengsel",
+      "Ønske om å flytte tilbake med en gang"
+    ],
+    "correct_answer": "Man føler seg ofte glad og optimistisk"
+  },
+  {
+    "question": "Hvem betaler for sykehusopphold i det offentlige helsevesenet?",
+    "wrong_answers": [
+      "Pasienten betaler hele kostnaden",
+      "Arbeidsgiveren betaler"
+    ],
+    "correct_answer": "Det offentlige"
+  },
+  {
+    "question": "Hva betyr poliklinisk behandling?",
+    "wrong_answers": [
+      "Behandling hjemme",
+      "Behandling hos fastlegen"
+    ],
+    "correct_answer": "Behandling på sykehus uten innleggelse"
+  },
+  {
+    "question": "Hvor ofte anbefales det å pusse tennene?",
+    "wrong_answers": [
+      "Én gang om dagen",
+      "Tre ganger om dagen"
+    ],
+    "correct_answer": "To ganger om dagen"
+  },
+  {
+    "question": "Hvor mange svangerskapskontroller anbefales normalt i Norge?",
+    "wrong_answers": [
+      "2–4",
+      "15–20"
+    ],
+    "correct_answer": "8–12"
+  },
+  {
+    "question": "Hva er kjønnsuttrykk?",
+    "wrong_answers": [
+      "Hvilket kjønn en person er registrert med",
+      "Hvem en person forelsker seg i"
+    ],
+    "correct_answer": "Hvordan en person uttrykker kjønnet sitt gjennom for eksempel klær og stil"
+  },
+  {
+    "question": "Omtrent hvor stor andel av befolkningen i Norge eier boligen sin?",
+    "wrong_answers": [
+      "40 %",
+      "60 %"
+    ],
+    "correct_answer": "80 %"
+  },
+  {
+    "question": "Hva dekker husleien i et borettslag blant annet?",
+    "wrong_answers": [
+      "Bare strøm",
+      "Bare internett"
+    ],
+    "correct_answer": "Fellesgjeld, kommunale avgifter og bygningsforsikring"
+  },
+  {
+    "question": "Hva sier ekteskapsloven om ekteskap?",
+    "wrong_answers": [
+      "Foreldre må godkjenne ekteskapet",
+      "Man må ha bodd fem år i Norge"
+    ],
+    "correct_answer": "Ekteskap skal inngås frivillig"
+  },
+  {
+    "question": "Hva kan negativ sosial kontroll føre til?",
+    "wrong_answers": [
+      "Større personlig frihet",
+      "Bedre integrering"
+    ],
+    "correct_answer": "At en person mister muligheten til å leve et fritt og selvstendig liv"
+  },
+  {
+    "question": "Hva er Norges offisielle skriftspråk?",
+    "wrong_answers": [
+      "Norsk og engelsk",
+      "Bokmål og svensk"
+    ],
+    "correct_answer": "Bokmål og nynorsk"
+  },
+  {
+    "question": "Hva heter Norges største innsjø?",
+    "wrong_answers": [
+      "Femunden",
+      "Randsfjorden"
+    ],
+    "correct_answer": "Mjøsa"
+  },
+  {
+    "question": "Hva er den eldste befolkningsgruppen i Norge?",
+    "wrong_answers": [
+      "Kvenene",
+      "Skogfinnene"
+    ],
+    "correct_answer": "Samene"
+  },
+  {
+    "question": "Når åpnet Sametinget?",
+    "wrong_answers": [
+      "1959",
+      "1965"
+    ],
+    "correct_answer": "1989"
+  },
+  {
+    "question": "Hvem samlet Norge til ett rike ifølge historien?",
+    "wrong_answers": [
+      "Olav den hellige",
+      "Haakon VII"
+    ],
+    "correct_answer": "Harald Hårfagre"
+  },
+  {
+    "question": "Hva skjedde i slaget på Stiklestad?",
+    "wrong_answers": [
+      "Norge ble en republikk",
+      "Unionen med Sverige ble oppløst"
+    ],
+    "correct_answer": "Kristendommen fikk etter hvert sterkere fotfeste i Norge"
+  },
+  {
+    "question": "Hvor ofte er det stortingsvalg eller lokalvalg i Norge?",
+    "wrong_answers": [
+      "Hvert år",
+      "Hvert fjerde år"
+    ],
+    "correct_answer": "Hvert annet år"
+  },
+  {
+    "question": "Når er det forbudt å tenne bål i eller nær skog uten særskilt tillatelse?",
+    "wrong_answers": [
+      "1. januar til 1. april",
+      "1. juni til 31. august"
+    ],
+    "correct_answer": "15. april til 15. september"
+  },
+  {
+    "question": "Hva er den høyeste karakteren en elev kan få på ungdomsskolen?",
+    "wrong_answers": [
+      "5",
+      "10"
+    ],
+    "correct_answer": "6"
+  },
+  {
+    "question": "Hvem har ansvaret for videregående opplæring i Norge?",
+    "wrong_answers": [
+      "Kommunen",
+      "Stortinget"
+    ],
+    "correct_answer": "Fylkeskommunen"
+  },
+  {
+    "question": "Hvem kan godkjenne utdanning fra utlandet for de fleste yrker?",
+    "wrong_answers": [
+      "NAV",
+      "Politiet"
+    ],
+    "correct_answer": "Direktoratet for høyere utdanning og kompetanse (HK-dir)"
+  },
+  {
+    "question": "Hva er målet med norskopplæringen for innvandrere?",
+    "wrong_answers": [
+      "Å få norsk statsborgerskap",
+      "Å kunne studere ved universitet"
+    ],
+    "correct_answer": "Å dokumentere et bestemt nivå i norsk"
+  },
+  {
+    "question": "Hvem representerer arbeidstakerne i HMS-arbeidet på en arbeidsplass?",
+    "wrong_answers": [
+      "Ordføreren",
+      "Politiet"
+    ],
+    "correct_answer": "Verneombudet"
+  },
+  {
+    "question": "Hva regulerer ferieloven blant annet?",
+    "wrong_answers": [
+      "Lønnsnivå",
+      "Pensjonsalder"
+    ],
+    "correct_answer": "Rett til ferie og feriepenger"
+  },
+  {
+    "question": "Hva bør en jobbsøknad inneholde?",
+    "wrong_answers": [
+      "Bare referanser",
+      "Bare karakterutskrifter"
+    ],
+    "correct_answer": "Informasjon om deg selv og bakgrunnen din"
+  },
+  {
+    "question": "Hva er en CV?",
+    "wrong_answers": [
+      "En arbeidskontrakt",
+      "Et skattekort"
+    ],
+    "correct_answer": "En oversikt over utdanning og arbeidserfaring"
+  },
+  {
+    "question": "Hva betyr etisk bevissthet?",
+    "wrong_answers": [
+      "Å følge alle regler uten å tenke",
+      "Å alltid være enig med andre"
+    ],
+    "correct_answer": "Å kunne vurdere ulike hensyn og ta ansvarlige valg"
+  },
+  {
+    "question": "Hva bygger barnehagens arbeid på?",
+    "wrong_answers": [
+      "Arbeidsmiljøloven",
+      "Grunnloven"
+    ],
+    "correct_answer": "Barnehageloven"
+  },
+  {
+    "question": "Hva er vanlig varighet på en midlertidig oppholdstillatelse når man først får den?",
+    "wrong_answers": [
+      "6 måneder",
+      "10 år"
+    ],
+    "correct_answer": "Tre eller fem år"
+  },
+  {
+    "question": "Hva må en asylsøker gjøre for å søke beskyttelse i Norge?",
+    "wrong_answers": [
+      "Søke fra hjemlandet",
+      "Søke gjennom NAV"
+    ],
+    "correct_answer": "Komme til Norge og søke asyl"
+  },
+  {
+    "question": "Hva skjer vanligvis før en skilsmisse kan gjennomføres?",
+    "wrong_answers": [
+      "Begge må ta en eksamen",
+      "De må bo i forskjellige land"
+    ],
+    "correct_answer": "Ektefellene må som hovedregel være separert i ett år"
+  },
+  {
+    "question": "Når fikk personer av samme kjønn rett til å gifte seg i Norge?",
+    "wrong_answers": [
+      "1999",
+      "2015"
+    ],
+    "correct_answer": "2009"
+  },
+  {
+    "question": "Hva er telefonnummeret til Alarmtelefonen for barn og unge?",
+    "wrong_answers": [
+      "110",
+      "113"
+    ],
+    "correct_answer": "116 111"
+  },
+  {
+    "question": "Hva betyr dugnad?",
+    "wrong_answers": [
+      "Betalt ekstraarbeid",
+      "Kommunalt arbeid"
+    ],
+    "correct_answer": "Frivillig, ulønnet arbeid"
+  },
+  {
+    "question": "Hva er en sosial arena?",
+    "wrong_answers": [
+      "Et kjøpesenter",
+      "Et offentlig kontor"
+    ],
+    "correct_answer": "Et sted hvor mennesker møtes og er sammen"
+  },
+  {
+    "question": "Hva er et eksempel på uformell politisk deltakelse?",
+    "wrong_answers": [
+      "Å være statsminister",
+      "Å sitte i Høyesterett"
+    ],
+    "correct_answer": "Å delta i en underskriftskampanje"
+  },
+  {
+    "question": "Hva er frivillig når det gjelder vaksiner i Norge?",
+    "wrong_answers": [
+      "Kun vaksiner for voksne",
+      "Kun influensavaksinen"
+    ],
+    "correct_answer": "Alle vaksiner, selv om de anbefales"
+  },
+  {
+    "question": "Hva er den vanligste dødsårsaken i Norge sammen med kreft?",
+    "wrong_answers": [
+      "Tuberkulose",
+      "Influensa"
+    ],
+    "correct_answer": "Hjerte- og karsykdommer"
+  },
+  {
+    "question": "Hva er gratis for gravide i Norge?",
+    "wrong_answers": [
+      "Privat fødsel",
+      "Privat tannbehandling"
+    ],
+    "correct_answer": "Svangerskapskontroller"
+  },
+  {
+    "question": "Hva handler familieplanlegging om?",
+    "wrong_answers": [
+      "Å velge barnas skole",
+      "Å planlegge familiens økonomi"
+    ],
+    "correct_answer": "Å planlegge når og hvor mange barn man ønsker"
+  },
+  {
+    "question": "Hva viser et budsjett?",
+    "wrong_answers": [
+      "Bare hvor mye skatt du betaler",
+      "Bare hvor mye du har spart"
+    ],
+    "correct_answer": "Inntekter og utgifter i en periode"
+  },
+  {
+    "question": "Hva er renter?",
+    "wrong_answers": [
+      "Pengene du betaler ned på lånet",
+      "En type skatt"
+    ],
+    "correct_answer": "Kostnaden ved å låne penger"
+  },
+  {
+    "question": "Hva er straffen for å tvinge noen til å gifte seg ifølge straffeloven?",
+    "wrong_answers": [
+      "Bot",
+      "Inntil 2 års fengsel"
+    ],
+    "correct_answer": "Inntil 6 års fengsel"
+  },
+  {
+    "question": "Hva er et eksempel på en fornybar ressurs?",
+    "wrong_answers": [
+      "Olje",
+      "Naturgass"
+    ],
+    "correct_answer": "Vind"
+  },
+  {
+    "question": "Hva betyr gjenbruk?",
+    "wrong_answers": [
+      "Å smelte om materialer",
+      "Å kaste avfall riktig"
+    ],
+    "correct_answer": "At ting brukes på nytt av andre"
+  },
+  {
+    "question": "Hva er Norges lengste fjord?",
+    "wrong_answers": [
+      "Hardangerfjorden",
+      "Geirangerfjorden"
+    ],
+    "correct_answer": "Sognefjorden"
+  },
+  {
+    "question": "Hva er Norges høyeste fjell?",
+    "wrong_answers": [
+      "Snøhetta",
+      "Glittertind"
+    ],
+    "correct_answer": "Galdhøpiggen"
+  },
+  {
+    "question": "Hva er den offisielle nasjonaldagen i Norge?",
+    "wrong_answers": [
+      "1. mai",
+      "6. februar"
+    ],
+    "correct_answer": "17. mai"
+  },
+  {
+    "question": "Når ble FNs verdenserklæring om menneskerettighetene vedtatt?",
+    "wrong_answers": [
+      "1914",
+      "1976"
+    ],
+    "correct_answer": "1948"
+  },
+  {
+    "question": "Hva er en av Stortingets viktigste oppgaver?",
+    "wrong_answers": [
+      "Å dømme i rettssaker",
+      "Å lede politiet"
+    ],
+    "correct_answer": "Å vedta lover og statsbudsjettet"
+  },
+  {
+    "question": "Hvor mange år varer videregående opplæring normalt?",
+    "wrong_answers": [
+      "2 år",
+      "4 år"
+    ],
+    "correct_answer": "3 år"
+  },
+  {
+    "question": "Hva er den vanligste alderen for førstegangsfødende kvinner i Norge?",
+    "wrong_answers": [
+      "25 år",
+      "35 år"
+    ],
+    "correct_answer": "30 år"
+  },
+  {
+    "question": "Hvor lenge får foreldre med lønnet arbeid til sammen foreldrepermisjon ved fødsel?",
+    "wrong_answers": [
+      "26 uker",
+      "52 uker"
+    ],
+    "correct_answer": "61 uker"
+  },
+  {
+    "question": "Hva er SFO?",
+    "wrong_answers": [
+      "En videregående skole",
+      "En frivillig organisasjon"
+    ],
+    "correct_answer": "Et tilbud før og etter skoletid for barn i 1.–4. klasse"
+  },
+  {
+    "question": "Hva er den vanlige pensjonsalderen i Norge?",
+    "wrong_answers": [
+      "62 år",
+      "70 år"
+    ],
+    "correct_answer": "67 år"
+  },
+  {
+    "question": "Hva skjer med de fleste som dør i Norge?",
+    "wrong_answers": [
+      "Alle blir kremert",
+      "Alle blir sendt til hjemlandet"
+    ],
+    "correct_answer": "De fleste blir gravlagt på en gravplass"
+  },
+  {
+    "question": "Hvem vedtok integreringsloven?",
+    "wrong_answers": [
+      "Kommunestyret",
+      "Regjeringen"
+    ],
+    "correct_answer": "Stortinget"
+  },
+  {
+    "question": "Hva er et studieforberedende utdanningsprogram?",
+    "wrong_answers": [
+      "Et program som kun gir fagbrev",
+      "Et program for personer over 30 år"
+    ],
+    "correct_answer": "Et program som forbereder elever på høyere utdanning"
+  },
+  {
+    "question": "Hvor stor andel av voksne i Norge har høyere utdanning?",
+    "wrong_answers": [
+      "20 %",
+      "60 %"
+    ],
+    "correct_answer": "Omtrent 42 %"
+  },
+  {
+    "question": "Hva må studielån vanligvis gjøre etter endt utdanning?",
+    "wrong_answers": [
+      "Ettergis automatisk",
+      "Betales av arbeidsgiveren"
+    ],
+    "correct_answer": "Betales tilbake"
+  },
+  {
+    "question": "Når ble Statens lånekasse opprettet?",
+    "wrong_answers": [
+      "1905",
+      "1976"
+    ],
+    "correct_answer": "1947"
+  },
+  {
+    "question": "Hva velger omtrent halvparten av elevene i videregående opplæring?",
+    "wrong_answers": [
+      "Påbygg til generell studiekompetanse",
+      "Folkehøgskole"
+    ],
+    "correct_answer": "Yrkesfag"
+  },
+  {
+    "question": "Omtrent hvor mange elever fullfører videregående opplæring?",
+    "wrong_answers": [
+      "50 %",
+      "95 %"
+    ],
+    "correct_answer": "Nesten 80 %"
+  },
+  {
+    "question": "Hva kan mange studenter ha i studielån når de er ferdig utdannet?",
+    "wrong_answers": [
+      "Under 50 000 kroner",
+      "Omtrent 100 000 kroner"
+    ],
+    "correct_answer": "Over 300 000 kroner"
+  },
+  {
+    "question": "Hva har voksne rett til dersom de ikke har fullført grunnskolen?",
+    "wrong_answers": [
+      "Gratis universitetsutdanning",
+      "Gratis førerkortopplæring"
+    ],
+    "correct_answer": "Gratis grunnskoleopplæring"
+  },
+  {
+    "question": "Hvem har ansvar for grunnskolen?",
+    "wrong_answers": [
+      "Fylkeskommunen",
+      "NAV"
+    ],
+    "correct_answer": "Kommunen"
+  },
+  {
+    "question": "Hvem kan helsepersonell søke autorisasjon hos dersom de har utdanning fra utlandet?",
+    "wrong_answers": [
+      "HK-dir",
+      "UDI"
+    ],
+    "correct_answer": "Helsedirektoratet"
+  },
+  {
+    "question": "Hva avgjør hvilket nivå en deltaker skal nå i norskopplæringen?",
+    "wrong_answers": [
+      "Alder",
+      "Hvor lenge personen har bodd i Norge"
+    ],
+    "correct_answer": "Tidligere utdanningsbakgrunn"
+  },
+  {
+    "question": "Hva er fristen for personer med videregående eller høyere utdanning til å fullføre norskopplæringen?",
+    "wrong_answers": [
+      "6 måneder",
+      "3 år"
+    ],
+    "correct_answer": "18 måneder"
+  },
+  {
+    "question": "Omtrent hvor stor andel av arbeidstakerne i Norge er medlem av en fagforening?",
+    "wrong_answers": [
+      "25 %",
+      "75 %"
+    ],
+    "correct_answer": "Omtrent 50 %"
+  },
+  {
+    "question": "Hva er et eksempel på noe en fagforening forhandler om?",
+    "wrong_answers": [
+      "Boliglån",
+      "Barnehageplasser"
+    ],
+    "correct_answer": "Arbeidstid"
+  },
+  {
+    "question": "Hva står HMS for?",
+    "wrong_answers": [
+      "Hus, Miljø og Samfunn",
+      "Helse, Medisin og Service"
+    ],
+    "correct_answer": "Helse, miljø og sikkerhet"
+  },
+  {
+    "question": "Hva skal en arbeidsavtale blant annet inneholde ifølge arbeidsmiljøloven?",
+    "wrong_answers": [
+      "Hvilket politisk parti arbeidstakeren stemmer på",
+      "Hvilken bank arbeidstakeren bruker"
+    ],
+    "correct_answer": "Vilkårene for arbeidsforholdet"
+  },
+  {
+    "question": "Hva er gjennomsnittlig brutto årslønn i Norge ifølge pensum?",
+    "wrong_answers": [
+      "400 000 kroner",
+      "800 000 kroner"
+    ],
+    "correct_answer": "Omtrent 600 000 kroner"
+  },
+  {
+    "question": "Hvem må betale skatt i Norge?",
+    "wrong_answers": [
+      "Bare personer med fast jobb",
+      "Bare personer som eier bolig"
+    ],
+    "correct_answer": "Alle som tjener over et fastsatt minstebeløp"
+  },
+  {
+    "question": "Hva var den viktigste næringen i Norge for 150 år siden?",
+    "wrong_answers": [
+      "Olje og gass",
+      "Turisme"
+    ],
+    "correct_answer": "Jordbruk, skogbruk og fiske"
+  },
+  {
+    "question": "Hva førte byggingen av fabrikker til på slutten av 1800-tallet?",
+    "wrong_answers": [
+      "Flere flyttet til bygdene",
+      "Færre begynte å arbeide"
+    ],
+    "correct_answer": "Mange flyttet til byene for å arbeide"
+  },
+  {
+    "question": "Omtrent hvor stor andel av befolkningen arbeider i offentlig sektor i dag?",
+    "wrong_answers": [
+      "10 %",
+      "50 %"
+    ],
+    "correct_answer": "30 %"
+  },
+  {
+    "question": "Hva er et viktig kjennetegn ved et godt jobbsøknadsbrev?",
+    "wrong_answers": [
+      "Det bør være skrevet på engelsk",
+      "Det bør være håndskrevet"
+    ],
+    "correct_answer": "Det bør være skrevet på korrekt norsk"
+  },
+  {
+    "question": "Hva er et av spørsmålene man bør stille når man vurderer en kilde?",
+    "wrong_answers": [
+      "Er teksten lang nok?",
+      "Har teksten bilder?"
+    ],
+    "correct_answer": "Er informasjonen riktig?"
+  },
+  {
+    "question": "Hvilken menneskerettighet er personvern knyttet til?",
+    "wrong_answers": [
+      "Retten til gratis utdanning",
+      "Retten til arbeid"
+    ],
+    "correct_answer": "Retten til privatliv"
+  },
+  {
+    "question": "Hva lærer barn blant annet på skolen gjennom kritisk tenkning?",
+    "wrong_answers": [
+      "Hvordan man stemmer ved valg",
+      "Hvordan man starter en bedrift"
+    ],
+    "correct_answer": "Å argumentere for egne meninger"
+  },
+  {
+    "question": "Hva er formålet med barnehagen?",
+    "wrong_answers": [
+      "Å forberede barn til universitetsstudier",
+      "Å gi foreldrene gratis arbeidstid"
+    ],
+    "correct_answer": "Å være et sted der barn kan leke, lære og bli tatt vare på"
+  },
+  {
+    "question": "Hvem betaler den største delen av kostnaden for en barnehageplass?",
+    "wrong_answers": [
+      "Foreldrene",
+      "Arbeidsgiveren"
+    ],
+    "correct_answer": "Kommunen"
+  },
+  {
+    "question": "Hva kan familier med flere barn i samme barnehage få i enkelte kommuner?",
+    "wrong_answers": [
+      "Gratis mat",
+      "Gratis skolebøker"
+    ],
+    "correct_answer": "Søskenmoderasjon"
+  },
+  {
+    "question": "Hva har foreldre som ikke snakker norsk rett til på foreldremøter?",
+    "wrong_answers": [
+      "Gratis barnevakt",
+      "Gratis transport"
+    ],
+    "correct_answer": "Tolk"
+  },
+  {
+    "question": "Omtrent hvor stor andel av norske elever går på privatskole?",
+    "wrong_answers": [
+      "20 %",
+      "15 %"
+    ],
+    "correct_answer": "Under 5 %"
+  },
+  {
+    "question": "Hvor ofte skal elev, foreldre og lærer ha samtale om elevens utvikling?",
+    "wrong_answers": [
+      "Én gang i året",
+      "Hver måned"
+    ],
+    "correct_answer": "Minst to ganger i året"
+  },
+  {
+    "question": "Hva er viktig at foreldre gjør når skolen sender skriftlig informasjon?",
+    "wrong_answers": [
+      "Leverer den tilbake usignert",
+      "Sender den til kommunen"
+    ],
+    "correct_answer": "Leser og setter seg inn i informasjonen"
+  },
+  {
+    "question": "Hva er en av de to hovedretningene i videregående opplæring?",
+    "wrong_answers": [
+      "Forskerlinje",
+      "Militærlinje"
+    ],
+    "correct_answer": "Studieforberedende"
+  },
+  {
+    "question": "Hvem har rett til plass i videregående opplæring?",
+    "wrong_answers": [
+      "Alle over 30 år",
+      "Bare personer med norsk statsborgerskap"
+    ],
+    "correct_answer": "Ungdom mellom 16 og 25 år"
+  },
+  {
+    "question": "Hva er gratis ved offentlige videregående skoler?",
+    "wrong_answers": [
+      "Førerkortopplæring",
+      "Universitetsutdanning"
+    ],
+    "correct_answer": "Undervisningen"
+  },
+  {
+    "question": "Hva kalles læring som skjer gjennom hele livet?",
+    "wrong_answers": [
+      "Fjernundervisning",
+      "Etterutdanning"
+    ],
+    "correct_answer": "Livslang læring"
+  },
+  {
+    "question": "Hva er en av NAVs oppgaver?",
+    "wrong_answers": [
+      "Å drive sykehus",
+      "Å vedta lover"
+    ],
+    "correct_answer": "Å bidra til et velfungerende arbeidsmarked"
+  },
+  {
+    "question": "Hva mister man blant annet dersom man arbeider svart?",
+    "wrong_answers": [
+      "Stemmeretten",
+      "Retten til bankkonto"
+    ],
+    "correct_answer": "Rett til sykepenger og feriepenger"
+  },
+  {
+    "question": "Hva skjedde med andelen som arbeidet i jordbruk fra 1950 til i dag?",
+    "wrong_answers": [
+      "Den økte kraftig",
+      "Den har vært omtrent uendret"
+    ],
+    "correct_answer": "Den gikk ned fra over 20 % til rundt 3 %"
+  },
+  {
+    "question": "Hva bør både CV og jobbsøknad være skrevet på?",
+    "wrong_answers": [
+      "Engelsk",
+      "Svensk"
+    ],
+    "correct_answer": "Korrekt norsk"
+  },
+  {
+    "question": "Hva er en viktig del av kildekritikk?",
+    "wrong_answers": [
+      "Å lese kun én kilde",
+      "Å stole på alt som står på internett"
+    ],
+    "correct_answer": "Å vurdere om viktige fakta mangler"
+  },
+  {
+    "question": "Hvor er retten til privatliv nedfelt ifølge pensum?",
+    "wrong_answers": [
+      "I Ferieloven",
+      "I Arbeidsmiljøloven"
+    ],
+    "correct_answer": "I Den europeiske menneskerettskonvensjonen"
+  },
+  {
+    "question": "Hva er gjennomsnittlig antall barn per kvinne i Norge ifølge pensum?",
+    "wrong_answers": [
+      "2,1",
+      "2,8"
+    ],
+    "correct_answer": "1,5"
+  },
+  {
+    "question": "Hvor lenge får foreldre barnetrygd?",
+    "wrong_answers": [
+      "Til barnet fyller 16 år",
+      "Til barnet fyller 20 år"
+    ],
+    "correct_answer": "Til barnet fyller 18 år"
+  },
+  {
+    "question": "Hva gjør mange foreldre frivillig i norske barnehager?",
+    "wrong_answers": [
+      "Underviser barna hver uke",
+      "Betaler lærerlønn"
+    ],
+    "correct_answer": "Deltar på dugnad"
+  },
+  {
+    "question": "Hva skjer med mange innvandrere i den andre fasen av den mentale migrasjonsprosessen?",
+    "wrong_answers": [
+      "De lærer språket med en gang",
+      "De ønsker ikke kontakt med hjemlandet"
+    ],
+    "correct_answer": "De savner livet de hadde før og synes mye er vanskelig"
+  },
+  {
+    "question": "Hva er et eksempel på en positiv verdi i en individualistisk kultur?",
+    "wrong_answers": [
+      "Lydighet",
+      "Gruppens interesser"
+    ],
+    "correct_answer": "Selvstendighet"
+  },
+  {
+    "question": "Hva har ansatte i barnevernet taushetsplikt om?",
+    "wrong_answers": [
+      "Norske lover",
+      "Kommunens budsjett"
+    ],
+    "correct_answer": "Opplysninger om barna og familiene de arbeider med"
+  },
+  {
+    "question": "Hva ble ordet «dugnad» kåret til i 2004?",
+    "wrong_answers": [
+      "Årets ungdomsord",
+      "Norges vakreste ord"
+    ],
+    "correct_answer": "Norges nasjonalord"
+  },
+  {
+    "question": "Hva er et eksempel på formell politisk deltakelse?",
+    "wrong_answers": [
+      "Å diskutere politikk på sosiale medier",
+      "Å delta i en demonstrasjon"
+    ],
+    "correct_answer": "Å delta i en valgkamp"
+  },
+  {
+    "question": "Hva er vanlig blant innvandrere ifølge pensum?",
+    "wrong_answers": [
+      "Lavere forekomst av diabetes",
+      "Bedre tannhelse enn resten av befolkningen"
+    ],
+    "correct_answer": "Høyere forekomst av vitamin D-mangel"
+  },
+  {
+    "question": "Fra hvilken alder betaler barn ikke lenger fritak for pasientavgift?",
+    "wrong_answers": [
+      "12 år",
+      "18 år"
+    ],
+    "correct_answer": "16 år"
+  },
+  {
+    "question": "Hvem har ansvar for helsekontroller av skolebarn?",
+    "wrong_answers": [
+      "NAV",
+      "Politiet"
+    ],
+    "correct_answer": "Skolehelsetjenesten"
+  },
+  {
+    "question": "Hva betyr avdrag på et lån?",
+    "wrong_answers": [
+      "Rentene på lånet",
+      "Gebyrene banken tar"
+    ],
+    "correct_answer": "Nedbetaling av selve lånet"
+  },
+  {
+    "question": "Hva må man følge dersom man eier en andel i et borettslag?",
+    "wrong_answers": [
+      "Bare kommunens regler",
+      "Kun bankens regler"
+    ],
+    "correct_answer": "Borettslagets regler og vedtekter"
+  },
+  {
+    "question": "Hva er et eksempel på psykisk vold?",
+    "wrong_answers": [
+      "Å gi medisinsk behandling",
+      "Å nekte noen dessert"
+    ],
+    "correct_answer": "Å kontrollere eller true en person over tid"
+  },
+  {
+    "question": "Hva er hovedmålet med naturvern?",
+    "wrong_answers": [
+      "Å bygge flere boliger",
+      "Å øke oljeproduksjonen"
+    ],
+    "correct_answer": "Å sikre gode leveområder for mennesker, dyr og planter"
+  },
+  {
+    "question": "Hvilken lov ligger til grunn for aktivitetene i norske barnehager?",
+    "wrong_answers": [
+      "Arbeidsmiljøloven",
+      "Barneloven"
+    ],
+    "correct_answer": "Barnehageloven"
+  },
+  {
+    "question": "Hvor lenge varer grunnskolen i Norge?",
+    "wrong_answers": [
+      "8 år",
+      "12 år"
+    ],
+    "correct_answer": "10 år"
+  },
+  {
+    "question": "Når begynner barn vanligvis på skolen i Norge?",
+    "wrong_answers": [
+      "Det året de fyller fem år",
+      "Det året de fyller sju år"
+    ],
+    "correct_answer": "Det året de fyller seks år"
+  },
+  {
+    "question": "Hva er den beste karakteren i norsk grunnskole?",
+    "wrong_answers": [
+      "5",
+      "10"
+    ],
+    "correct_answer": "6"
+  },
+  {
+    "question": "Hvem har rett til en plass i videregående skole?",
+    "wrong_answers": [
+      "Bare elever under 18 år",
+      "Alle personer over 25 år"
+    ],
+    "correct_answer": "Elever mellom 16 og 25 år"
+  },
+  {
+    "question": "Når er den vanlige søknadsfristen for videregående skole?",
+    "wrong_answers": [
+      "1 januar",
+      "1 juni"
+    ],
+    "correct_answer": "1 mars"
+  },
+  {
+    "question": "Hvilken rett har voksne som ikke har fullført grunnskolen?",
+    "wrong_answers": [
+      "De må betale for privatundervisning",
+      "De kan bare ta videregående opplæring"
+    ],
+    "correct_answer": "De har rett til gratis grunnskoleopplæring"
+  },
+  {
+    "question": "Hva betyr livslang læring?",
+    "wrong_answers": [
+      "At man bare lærer mens man går på skolen",
+      "At all utdanning må vare resten av livet"
+    ],
+    "correct_answer": "At vi lærer gjennom hele livet"
+  },
+  {
+    "question": "Hva er en viktig oppgave for fagforeningene?",
+    "wrong_answers": [
+      "Å bestemme skattenivået",
+      "Å ansette ledere i private bedrifter"
+    ],
+    "correct_answer": "Å forhandle om lønn og andre rettigheter"
+  },
+  {
+    "question": "Hva kan arbeidstakere gjøre hvis partene ikke blir enige i en arbeidskonflikt?",
+    "wrong_answers": [
+      "De kan avskaffe arbeidsmiljøloven",
+      "De kan nekte å betale skatt"
+    ],
+    "correct_answer": "De kan gå til streik"
+  },
+  {
+    "question": "Hvilken lov regulerer blant annet arbeidsavtaler, arbeidstid og arbeidsmiljø?",
+    "wrong_answers": [
+      "Ekteskapsloven",
+      "Opplæringsloven"
+    ],
+    "correct_answer": "Arbeidsmiljøloven"
+  },
+  {
+    "question": "Hvor mye ferie har arbeidstakere minst rett til hvert år?",
+    "wrong_answers": [
+      "To uker",
+      "Åtte uker"
+    ],
+    "correct_answer": "Fire uker og én dag"
+  },
+  {
+    "question": "Hva er NAV ansvarlig for?",
+    "wrong_answers": [
+      "Universiteter og høyskoler",
+      "Politi og domstoler"
+    ],
+    "correct_answer": "Trygder, pensjoner og andre velferdsordninger"
+  },
+  {
+    "question": "Hva menes med svart arbeid?",
+    "wrong_answers": [
+      "Arbeid som bare utføres om natten",
+      "Frivillig arbeid for en organisasjon"
+    ],
+    "correct_answer": "Arbeid uten kontrakt og uten at det betales skatt"
+  },
+  {
+    "question": "Hvor finnes de fleste arbeidsplassene i Norge i dag?",
+    "wrong_answers": [
+      "I jordbruket",
+      "I fiskerinæringen"
+    ],
+    "correct_answer": "I tjenesteytende yrker"
+  },
+  {
+    "question": "Hva betyr kildekritikk?",
+    "wrong_answers": [
+      "Å tro på alt som står på internett",
+      "Å bare lese tekster man er enig i"
+    ],
+    "correct_answer": "Å vurdere informasjonen man leser på en kritisk måte"
+  },
+  {
+    "question": "Hva handler personvern om?",
+    "wrong_answers": [
+      "Retten til å publisere andres opplysninger",
+      "Plikten til å dele alle opplysninger med staten"
+    ],
+    "correct_answer": "Retten til privatliv og kontroll over egne personopplysninger"
+  },
+  {
+    "question": "Hvilke ytringer er ikke tillatt etter norsk lov?",
+    "wrong_answers": [
+      "Kritikk av et politisk parti",
+      "Diskusjoner om samfunnsspørsmål"
+    ],
+    "correct_answer": "Rasistiske eller diskriminerende ytringer"
+  },
+  {
+    "question": "Hvor mye betalt foreldrepermisjon kan to yrkesaktive foreldre samlet ha ved fødsel?",
+    "wrong_answers": [
+      "20 uker",
+      "100 uker"
+    ],
+    "correct_answer": "61 uker"
+  },
+  {
+    "question": "Hvem kan få kontantstøtte?",
+    "wrong_answers": [
+      "Alle foreldre med barn under 18 år",
+      "Foreldre med barn som går på videregående skole"
+    ],
+    "correct_answer": "Foreldre med barn mellom ett og to år som ikke går i barnehage"
+  },
+  {
+    "question": "Hva er den vanlige pensjonsalderen for både kvinner og menn i Norge?",
+    "wrong_answers": [
+      "60 år",
+      "75 år"
+    ],
+    "correct_answer": "67 år"
+  },
+  {
+    "question": "Hva må borgere fra EU- og EØS-land gjøre hvis de skal arbeide i Norge?",
+    "wrong_answers": [
+      "Søke om norsk statsborgerskap",
+      "Søke om asyl"
+    ],
+    "correct_answer": "Registrere seg hos politiet"
+  },
+  {
+    "question": "Hva er et mål med introduksjonsprogrammet?",
+    "wrong_answers": [
+      "Å gjøre deltakerne til norske statsborgere automatisk",
+      "Å gi deltakerne gratis bolig resten av livet"
+    ],
+    "correct_answer": "Å forberede deltakerne på arbeid eller utdanning"
+  },
+  {
+    "question": "Når fikk to personer av samme kjønn rett til å gifte seg i Norge?",
+    "wrong_answers": [
+      "1975",
+      "2020"
+    ],
+    "correct_answer": "2009"
+  },
+  {
+    "question": "Fra hvilken alder skal et barns mening tillegges betydelig vekt?",
+    "wrong_answers": [
+      "Fra barnet er 6 år",
+      "Fra barnet er 18 år"
+    ],
+    "correct_answer": "Fra barnet er 12 år"
+  },
+  {
+    "question": "Hva kan barn bestemme selv fra de fyller 15 år?",
+    "wrong_answers": [
+      "Om de skal betale skatt",
+      "Om de skal følge norske lover"
+    ],
+    "correct_answer": "Spørsmål om utdanning og medlemskap i organisasjoner"
+  },
+  {
+    "question": "Hva er en oppgave for barnevernet?",
+    "wrong_answers": [
+      "Å fastsette foreldrenes lønn",
+      "Å drive alle landets barnehager"
+    ],
+    "correct_answer": "Å bidra til at barn og unge får en trygg oppvekst"
+  },
+  {
+    "question": "Hva er alarmtelefonnummeret for barn og unge?",
+    "wrong_answers": [
+      "112",
+      "116 117"
+    ],
+    "correct_answer": "116 111"
+  },
+  {
+    "question": "Hvilket nummer ringer man til legevakten?",
+    "wrong_answers": [
+      "110",
+      "113"
+    ],
+    "correct_answer": "116 117"
+  },
+  {
+    "question": "Hvilket nummer skal man ringe ved en akutt medisinsk nødsituasjon?",
+    "wrong_answers": [
+      "116 111",
+      "116 117"
+    ],
+    "correct_answer": "113"
+  },
+  {
+    "question": "Hvem slipper å betale egenandel for offentlige helsetjenester?",
+    "wrong_answers": [
+      "Alle voksne under 30 år",
+      "Bare personer som er i arbeid"
+    ],
+    "correct_answer": "Barn under 16 år"
+  },
+  {
+    "question": "Hvor mye betaler personer mellom 18 og 24 år hos den offentlige tannhelsetjenesten?",
+    "wrong_answers": [
+      "De betaler hele kostnaden",
+      "De betaler ingenting"
+    ],
+    "correct_answer": "De betaler 25 prosent av kostnaden"
+  },
+  {
+    "question": "Hva betyr bruttolønn?",
+    "wrong_answers": [
+      "Lønn etter skatt",
+      "Bare feriepengene man mottar"
+    ],
+    "correct_answer": "Lønn før skatt"
+  },
+  {
+    "question": "Hva viser et budsjett?",
+    "wrong_answers": [
+      "Bare hvor mye skatt man betaler",
+      "Bare hvor mye penger man har lånt"
+    ],
+    "correct_answer": "Inntekter og utgifter for en bestemt periode"
+  },
+  {
+    "question": "Omtrent hvor stor andel av innbyggerne i Norge eier boligen sin?",
+    "wrong_answers": [
+      "20 prosent",
+      "50 prosent"
+    ],
+    "correct_answer": "80 prosent"
+  },
+  {
+    "question": "Hva er den strengeste straffen for å tvinge noen til å gifte seg?",
+    "wrong_answers": [
+      "En bot på 1 000 kroner",
+      "Samfunnsstraff i én måned"
+    ],
+    "correct_answer": "Fengsel i opptil seks år"
+  },
+  {
+    "question": "Hva kan negativ sosial kontroll gjøre med en person?",
+    "wrong_answers": [
+      "Gi personen større personlig frihet",
+      "Gjøre det lettere å leve selvstendig"
+    ],
+    "correct_answer": "Hindre personen i å leve et fritt og selvstendig liv"
+  },
+  {
+    "question": "Hva er de offisielle språkene i Norge?",
+    "wrong_answers": [
+      "Norsk og svensk",
+      "Norsk og engelsk"
+    ],
+    "correct_answer": "Norsk og samisk"
+  },
+  {
+    "question": "Hvorfor er klimaet i Norge varmere enn breddegraden skulle tilsi?",
+    "wrong_answers": [
+      "På grunn av nærheten til ekvator",
+      "På grunn av varme fra norske fjell"
+    ],
+    "correct_answer": "På grunn av Golfstrømmen"
+  },
+  {
+    "question": "Når åpnet Sametinget?",
+    "wrong_answers": [
+      "1905",
+      "2012"
+    ],
+    "correct_answer": "1989"
+  },
+  {
+    "question": "Hva var en konsekvens av svartedauden i Norge?",
+    "wrong_answers": [
+      "Norges befolkning ble fordoblet",
+      "Norge ble medlem av EU"
+    ],
+    "correct_answer": "Omtrent en tredel av befolkningen døde"
+  },
+  {
+    "question": "Hva skjedde på Eidsvoll i 1814?",
+    "wrong_answers": [
+      "Norge fant olje i Nordsjøen",
+      "Sametinget ble åpnet"
+    ],
+    "correct_answer": "Norge fikk sin egen grunnlov"
+  },
+  {
+    "question": "Når ble unionen mellom Norge og Sverige oppløst?",
+    "wrong_answers": [
+      "1814",
+      "1945"
+    ],
+    "correct_answer": "1905"
+  },
+  {
+    "question": "Når ble Norge okkupert av tyske styrker under andre verdenskrig?",
+    "wrong_answers": [
+      "17 mai 1814",
+      "7 juni 1905"
+    ],
+    "correct_answer": "9 april 1940"
+  },
+  {
+    "question": "Når fikk kvinner over 25 år stemmerett i Norge?",
+    "wrong_answers": [
+      "1898",
+      "1945"
+    ],
+    "correct_answer": "1913"
+  },
+  {
+    "question": "Hvor mange representanter sitter på Stortinget?",
+    "wrong_answers": [
+      "100",
+      "357"
+    ],
+    "correct_answer": "169"
+  },
+  {
+    "question": "Hva er en viktig oppgave for regjeringen?",
+    "wrong_answers": [
+      "Å velge representantene på Stortinget",
+      "Å avgjøre alle rettssaker"
+    ],
+    "correct_answer": "Å gjennomføre Stortingets vedtak"
+  },
+  {
+    "question": "Hvor ofte holdes det politiske valg i Norge?",
+    "wrong_answers": [
+      "Hvert år",
+      "Hvert femte år"
+    ],
+    "correct_answer": "Hvert andre år"
+  },
+  {
+    "question": "Hvor lenge kan man vanligvis telte på samme sted i naturen uten grunneierens tillatelse?",
+    "wrong_answers": [
+      "Én uke",
+      "Én måned"
+    ],
+    "correct_answer": "To døgn"
+  },
+  {
+    "question": "Hva er et mål med FNs bærekraftsmål?",
+    "wrong_answers": [
+      "Å øke bruken av ikke-fornybare ressurser",
+      "Å avskaffe internasjonalt samarbeid"
+    ],
+    "correct_answer": "Å utrydde fattigdom, bekjempe ulikhet og stoppe klimaendringene"
+  },
+  {
+    "question": "Hvem bestemmer den høyeste prisen foreldre kan betale for en barnehageplass?",
+    "wrong_answers": [
+      "Den enkelte barnehagen",
+      "Foreldrene"
+    ],
+    "correct_answer": "Stortinget"
+  },
+  {
+    "question": "Hvilken rett har foreldre som ikke snakker norsk, på foreldremøter i barnehagen?",
+    "wrong_answers": [
+      "Rett til å slippe å delta",
+      "Rett til å kreve at møtet holdes på engelsk"
+    ],
+    "correct_answer": "Rett til å ha med tolk"
+  },
+  {
+    "question": "Hvordan vurderes elevene vanligvis i barneskolen?",
+    "wrong_answers": [
+      "Med karakterer fra 1 til 6",
+      "Bare med en avsluttende eksamen"
+    ],
+    "correct_answer": "Med muntlige eller skriftlige vurderinger uten karakterer"
+  },
+  {
+    "question": "Hvilke karakterer brukes for orden og oppførsel på ungdomsskolen?",
+    "wrong_answers": [
+      "Bestått og ikke bestått",
+      "Karakterene 1 til 6"
+    ],
+    "correct_answer": "God, nokså god og lite god"
+  },
+  {
+    "question": "Hvor stor andel av elevene i Norge går på privatskole?",
+    "wrong_answers": [
+      "Omtrent 25 prosent",
+      "Mer enn 50 prosent"
+    ],
+    "correct_answer": "Mindre enn 5 prosent"
+  },
+  {
+    "question": "Hvor ofte skal eleven, foreldrene og læreren minst snakke sammen om elevens utvikling og trivsel?",
+    "wrong_answers": [
+      "Én gang hvert tredje år",
+      "Hver uke"
+    ],
+    "correct_answer": "To ganger i året"
+  },
+  {
+    "question": "Hvor lenge varer videregående opplæring vanligvis?",
+    "wrong_answers": [
+      "Ett år",
+      "Fem år"
+    ],
+    "correct_answer": "Tre år"
+  },
+  {
+    "question": "Hvilke to hovedretninger kan elever velge mellom på videregående skole?",
+    "wrong_answers": [
+      "Barneskole og ungdomsskole",
+      "Offentlig skole og hjemmeskole"
+    ],
+    "correct_answer": "Studieforberedende og yrkesfaglige programmer"
+  },
+  {
+    "question": "Hva er med på å bestemme hvilken videregående skole en elev kan komme inn på?",
+    "wrong_answers": [
+      "Foreldrenes inntekt",
+      "Hvor mange søsken eleven har"
+    ],
+    "correct_answer": "Karakterene fra 10. trinn"
+  },
+  {
+    "question": "Omtrent hvor stor andel av voksne i Norge har høyere utdanning?",
+    "wrong_answers": [
+      "10 prosent",
+      "80 prosent"
+    ],
+    "correct_answer": "42 prosent"
+  },
+  {
+    "question": "Når ble Statens lånekasse for utdanning opprettet?",
+    "wrong_answers": [
+      "1814",
+      "2005"
+    ],
+    "correct_answer": "1947"
+  },
+  {
+    "question": "Omtrent hvor mange elever fullfører videregående opplæring?",
+    "wrong_answers": [
+      "20 prosent",
+      "40 prosent"
+    ],
+    "correct_answer": "Nesten 80 prosent"
+  },
+  {
+    "question": "Hvor kan man søke om å få godkjent utdanning fra et annet land?",
+    "wrong_answers": [
+      "Hos NAV",
+      "Hos Skatteetaten"
+    ],
+    "correct_answer": "Hos Direktoratet for høyere utdanning og kompetanse"
+  },
+  {
+    "question": "Hvor kan helsepersonell med utenlandsk utdanning søke om autorisasjon?",
+    "wrong_answers": [
+      "Hos Utdanningsdirektoratet",
+      "Hos kommunen"
+    ],
+    "correct_answer": "Hos Helsedirektoratet"
+  },
+  {
+    "question": "Hvor raskt skal norskopplæringen som hovedregel være fullført?",
+    "wrong_answers": [
+      "Innen seks måneder",
+      "Innen ti år"
+    ],
+    "correct_answer": "Innen tre år"
+  },
+  {
+    "question": "Hva er fristen for å fullføre norskopplæringen for personer med videregående eller høyere utdanning?",
+    "wrong_answers": [
+      "Seks måneder",
+      "Fem år"
+    ],
+    "correct_answer": "18 måneder"
+  },
+  {
+    "question": "Omtrent hvor stor andel av arbeidstakerne i Norge er medlem av en fagforening?",
+    "wrong_answers": [
+      "5 prosent",
+      "90 prosent"
+    ],
+    "correct_answer": "50 prosent"
+  },
+  {
+    "question": "Hva kalles arbeidstakernes representant i saker om helse, miljø og sikkerhet?",
+    "wrong_answers": [
+      "Statsforvalter",
+      "Regnskapsfører"
+    ],
+    "correct_answer": "Verneombud"
+  },
+  {
+    "question": "Hvilken lov regulerer blant annet feriepenger og ferie under sykdom?",
+    "wrong_answers": [
+      "Barneloven",
+      "Folketrygdloven"
+    ],
+    "correct_answer": "Ferieloven"
+  },
+  {
+    "question": "Hvem har hovedansvaret for å tilby velferdsordninger i Norge?",
+    "wrong_answers": [
+      "Private bedrifter og banker",
+      "Frivillige organisasjoner alene"
+    ],
+    "correct_answer": "Staten og kommunene"
+  },
+  {
+    "question": "Hvor stor andel av de yrkesaktive arbeider i offentlig sektor?",
+    "wrong_answers": [
+      "Omtrent 5 prosent",
+      "Omtrent 70 prosent"
+    ],
+    "correct_answer": "Omtrent 30 prosent"
+  },
+  {
+    "question": "Hva er den gjennomsnittlige årlige bruttolønnen i Norge ifølge notatet?",
+    "wrong_answers": [
+      "Omtrent 200 000 kroner",
+      "Omtrent 1 500 000 kroner"
+    ],
+    "correct_answer": "Omtrent 600 000 kroner"
+  },
+  {
+    "question": "Hvem kan bli straffet for svart arbeid?",
+    "wrong_answers": [
+      "Bare arbeidsgiveren",
+      "Bare arbeidstakeren"
+    ],
+    "correct_answer": "Både arbeidsgiveren og arbeidstakeren"
+  },
+  {
+    "question": "Hvor stor andel arbeider i jordbruket i Norge i dag?",
+    "wrong_answers": [
+      "Omtrent 20 prosent",
+      "Omtrent 50 prosent"
+    ],
+    "correct_answer": "Omtrent 3 prosent"
+  },
+  {
+    "question": "Hva er en CV?",
+    "wrong_answers": [
+      "En arbeidskontrakt mellom arbeidsgiver og arbeidstaker",
+      "En oversikt over skatten man har betalt"
+    ],
+    "correct_answer": "Et dokument som kort beskriver utdanning og arbeidserfaring"
+  },
+  {
+    "question": "Hvor stor andel av jobbene i Norge antas å bli besatt gjennom nettverk uten å bli utlyst?",
+    "wrong_answers": [
+      "Mellom 5 og 10 prosent",
+      "Nesten 100 prosent"
+    ],
+    "correct_answer": "Mellom 60 og 80 prosent"
+  },
+  {
+    "question": "Omtrent hvor mange barn blir født i Norge hvert år?",
+    "wrong_answers": [
+      "5 500",
+      "550 000"
+    ],
+    "correct_answer": "55 000"
+  },
+  {
+    "question": "Hvor gamle er norske kvinner i gjennomsnitt når de får sitt første barn?",
+    "wrong_answers": [
+      "20 år",
+      "40 år"
+    ],
+    "correct_answer": "30 år"
+  },
+  {
+    "question": "Er omskjæring av jenter tillatt dersom jenta eller kvinnen samtykker?",
+    "wrong_answers": [
+      "Ja, hvis hun er over 18 år",
+      "Ja, hvis familien også samtykker"
+    ],
+    "correct_answer": "Nei, det er fortsatt ulovlig"
+  },
+  {
+    "question": "Hvor stor andel av barn på 1. til 4. trinn går på skolefritidsordningen?",
+    "wrong_answers": [
+      "Mindre enn 10 prosent",
+      "Omtrent 30 prosent"
+    ],
+    "correct_answer": "Mer enn 80 prosent"
+  },
+  {
+    "question": "Hvem kan få asyl i Norge?",
+    "wrong_answers": [
+      "Alle som ønsker en bedre betalt jobb",
+      "Alle som besøker Norge som turister"
+    ],
+    "correct_answer": "Personer som blir forfulgt i hjemlandet"
+  },
+  {
+    "question": "Hvor lenge har innvandrere vanligvis midlertidig oppholdstillatelse før permanent opphold kan bli aktuelt?",
+    "wrong_answers": [
+      "Én måned",
+      "Ti til femten år"
+    ],
+    "correct_answer": "De første tre eller fem årene"
+  },
+  {
+    "question": "Hva mottar deltakerne i introduksjonsprogrammet?",
+    "wrong_answers": [
+      "Automatisk norsk statsborgerskap",
+      "Gratis bil"
+    ],
+    "correct_answer": "Økonomisk støtte"
+  },
+  {
+    "question": "Hva er en husholdning?",
+    "wrong_answers": [
+      "Alle som bor i samme kommune",
+      "Alle medlemmer av en storfamilie"
+    ],
+    "correct_answer": "Personer som bor i samme hjem og har felles økonomi"
+  },
+  {
+    "question": "Hvor lenge må ektefeller som hovedregel ha vært separert før de kan få skilsmisse?",
+    "wrong_answers": [
+      "Én måned",
+      "Fem år"
+    ],
+    "correct_answer": "Ett år"
+  },
+  {
+    "question": "Hvor stor andel av alle barn bor sammen med både moren og faren sin?",
+    "wrong_answers": [
+      "25 prosent",
+      "100 prosent"
+    ],
+    "correct_answer": "75 prosent"
+  },
+  {
+    "question": "Hvem gjelder barneloven for?",
+    "wrong_answers": [
+      "Bare barn under 12 år",
+      "Alle personer under 25 år"
+    ],
+    "correct_answer": "Barn og unge under 18 år"
+  },
+  {
+    "question": "Hva skal ansatte som arbeider med barn gjøre hvis de mistenker vold i hjemmet?",
+    "wrong_answers": [
+      "Holde mistanken hemmelig",
+      "Bare snakke med naboene"
+    ],
+    "correct_answer": "Varsle barnevernet"
+  },
+  {
+    "question": "Når trådte Norges første lov om offentlig barnevern i kraft?",
+    "wrong_answers": [
+      "1814",
+      "1989"
+    ],
+    "correct_answer": "1900"
+  },
+  {
+    "question": "Når ble ordet «dugnad» kåret til Norges nasjonalord?",
+    "wrong_answers": [
+      "1905",
+      "2020"
+    ],
+    "correct_answer": "2004"
+  },
+  {
+    "question": "Hva er et eksempel på uformell politisk deltakelse?",
+    "wrong_answers": [
+      "Å arbeide som dommer",
+      "Å skrive ut et pass"
+    ],
+    "correct_answer": "Å delta i en protestmarsj"
+  },
+  {
+    "question": "Er det obligatorisk å ta vaksinene som tilbys barn i Norge?",
+    "wrong_answers": [
+      "Ja, alle vaksiner er påbudt",
+      "Ja, men bare for barn under fem år"
+    ],
+    "correct_answer": "Nei, det er frivillig, men sterkt anbefalt"
+  },
+  {
+    "question": "Hva er de vanligste dødsårsakene i Norge?",
+    "wrong_answers": [
+      "Tuberkulose og underernæring",
+      "Tannsykdommer og vitaminmangel"
+    ],
+    "correct_answer": "Hjerte- og karsykdommer og kreft"
+  },
+  {
+    "question": "Hva betyr poliklinisk behandling?",
+    "wrong_answers": [
+      "At pasienten må bo på sykehuset i flere uker",
+      "At behandlingen bare kan utføres hjemme"
+    ],
+    "correct_answer": "At pasienten behandles på sykehus uten å bli innlagt"
+  },
+  {
+    "question": "Hvilken plikt har alle som arbeider i helsevesenet?",
+    "wrong_answers": [
+      "Plikt til å fortelle familien alt om pasienten",
+      "Plikt til å behandle alle pasienter hjemme"
+    ],
+    "correct_answer": "Taushetsplikt"
+  },
+  {
+    "question": "Hva har en pasient rett til hvis pasienten og legen ikke forstår hverandre?",
+    "wrong_answers": [
+      "En ny fastlege i et annet fylke",
+      "Gratis transport til sykehuset"
+    ],
+    "correct_answer": "En gratis tolk"
+  },
+  {
+    "question": "Hvor lenge får barn og unge gratis regelmessige undersøkelser hos den offentlige tannhelsetjenesten?",
+    "wrong_answers": [
+      "Til de fyller 12 år",
+      "Til de fyller 25 år"
+    ],
+    "correct_answer": "Til de fyller 18 år"
+  },
+  {
+    "question": "Hvor mange svangerskapskontroller anbefales vanligvis?",
+    "wrong_answers": [
+      "Én til to kontroller",
+      "Mer enn 30 kontroller"
+    ],
+    "correct_answer": "Mellom 8 og 12 kontroller"
+  },
+  {
+    "question": "Hva betyr kjønnsuttrykk?",
+    "wrong_answers": [
+      "Hvem en person blir forelsket i",
+      "Hvilket kjønn som står registrert ved fødselen"
+    ],
+    "correct_answer": "Hvordan en person kler seg eller på andre måter uttrykker kjønn"
+  },
+  {
+    "question": "Hva skjer ofte i den andre fasen av den psykiske migrasjonsprosessen?",
+    "wrong_answers": [
+      "Personen føler seg umiddelbart fullstendig hjemme",
+      "Personen glemmer helt livet i hjemlandet"
+    ],
+    "correct_answer": "Personen blir sliten, frustrert og savner sitt tidligere liv"
+  },
+  {
+    "question": "Hvilke verdier skal norske barnehager bygge på?",
+    "wrong_answers": [
+      "Bare lokale tradisjoner",
+      "Barnehagens egne økonomiske mål"
+    ],
+    "correct_answer": "Menneskerettighetene"
+  },
+  {
+    "question": "Hvem betaler en stor del av kostnadene for en barnehageplass?",
+    "wrong_answers": [
+      "Barnets skole",
+      "Arbeidsgiveren til foreldrene"
+    ],
+    "correct_answer": "Kommunen"
+  },
+  {
+    "question": "Hva betyr søskenmoderasjon i barnehagen?",
+    "wrong_answers": [
+      "At søsken alltid må gå i forskjellige barnehager",
+      "At det eldste barnet får lengre åpningstid"
+    ],
+    "correct_answer": "At familien kan få lavere pris når flere søsken går i samme barnehage"
+  },
+  {
+    "question": "Hvordan er de ti årene i grunnskolen fordelt?",
+    "wrong_answers": [
+      "Fem år på barneskolen og fem år på ungdomsskolen",
+      "Åtte år på barneskolen og to år på ungdomsskolen"
+    ],
+    "correct_answer": "Sju år på barneskolen og tre år på ungdomsskolen"
+  },
+  {
+    "question": "Hvem har hovedansvaret for barnas oppdragelse?",
+    "wrong_answers": [
+      "Skolen",
+      "Kommunen"
+    ],
+    "correct_answer": "Foreldrene"
+  },
+  {
+    "question": "Hva koster det å gå på en offentlig videregående skole?",
+    "wrong_answers": [
+      "Det samme som på en privat skole",
+      "En fast studieavgift hvert semester"
+    ],
+    "correct_answer": "Det er gratis"
+  },
+  {
+    "question": "Hvordan fordeler elevene seg omtrent mellom studieforberedende og yrkesfaglige programmer?",
+    "wrong_answers": [
+      "Nesten alle velger studieforberedende",
+      "Nesten alle velger yrkesfag"
+    ],
+    "correct_answer": "Omtrent halvparten velger hver retning"
+  },
+  {
+    "question": "Hva må studenter gjøre med lån fra Lånekassen etter at studiene er avsluttet?",
+    "wrong_answers": [
+      "Gi pengene til universitetet",
+      "Be kommunen om å slette lånet"
+    ],
+    "correct_answer": "Betale lånet tilbake"
+  },
+  {
+    "question": "Hva betyr realkompetanse?",
+    "wrong_answers": [
+      "Karakterer fra grunnskolen",
+      "En utdanning som bare kan tas på universitetet"
+    ],
+    "correct_answer": "Kunnskaper og ferdigheter som kan være vanskelige å dokumentere"
+  },
+  {
+    "question": "Hvordan dokumenteres vanligvis nivået etter avsluttet norskopplæring?",
+    "wrong_answers": [
+      "Gjennom en prøve i matematikk",
+      "Gjennom et intervju med politiet"
+    ],
+    "correct_answer": "Gjennom en norskprøve"
+  },
+  {
+    "question": "Hvem må følge arbeidsmiljøloven?",
+    "wrong_answers": [
+      "Bare arbeidsgivere",
+      "Bare ansatte i offentlig sektor"
+    ],
+    "correct_answer": "Både arbeidsgivere og arbeidstakere"
+  },
+  {
+    "question": "Hvem deltar vanligvis i HMS-arbeidet på en arbeidsplass?",
+    "wrong_answers": [
+      "Bare bedriftens kunder",
+      "Politiet og Skatteetaten"
+    ],
+    "correct_answer": "Representanter for de ansatte, verneombudet og ledelsen"
+  },
+  {
+    "question": "Hvor stor del av statsbudsjettet forvalter NAV omtrent?",
+    "wrong_answers": [
+      "Én prosent",
+      "Hele statsbudsjettet"
+    ],
+    "correct_answer": "Omtrent en tredel"
+  },
+  {
+    "question": "Hvilken rettighet mister man vanligvis ved svart arbeid?",
+    "wrong_answers": [
+      "Retten til å bruke offentlig transport",
+      "Retten til å åpne en bankkonto"
+    ],
+    "correct_answer": "Retten til sykepenger fra arbeidet"
+  },
+  {
+    "question": "Hva er en jobbsøknad?",
+    "wrong_answers": [
+      "En oversikt over alle skattene man har betalt",
+      "En avtale om medlemskap i en fagforening"
+    ],
+    "correct_answer": "Et brev der man forteller om seg selv og bakgrunnen sin"
+  },
+  {
+    "question": "Hvorfor produserer Norge mer mat enn tidligere selv om færre arbeider i jordbruket?",
+    "wrong_answers": [
+      "Fordi Norge har fått mer dyrket jord",
+      "Fordi alle matvarer blir produsert i byene"
+    ],
+    "correct_answer": "Fordi landbruksmaskinene har blitt bedre"
+  },
+  {
+    "question": "Hva skjer med en økende andel av de døde i Norge?",
+    "wrong_answers": [
+      "De blir gravlagt i utlandet",
+      "De blir begravet uten seremoni"
+    ],
+    "correct_answer": "De blir kremert"
+  },
+  {
+    "question": "Er det obligatorisk å bruke skolefritidsordningen?",
+    "wrong_answers": [
+      "Ja, for alle elever på barneskolen",
+      "Ja, dersom begge foreldrene arbeider"
+    ],
+    "correct_answer": "Nei, ordningen er frivillig"
+  },
+  {
+    "question": "Hva kan være den strengeste straffen for grov kjønnslemlestelse?",
+    "wrong_answers": [
+      "Fengsel i opptil ett år",
+      "Bare en skriftlig advarsel"
+    ],
+    "correct_answer": "Fengsel i opptil 15 år"
+  },
+  {
+    "question": "Hvordan søker en asylsøker om beskyttelse i Norge?",
+    "wrong_answers": [
+      "Arbeidsgiveren søker på personens vegne",
+      "Personen blir automatisk registrert som flyktning"
+    ],
+    "correct_answer": "Personen kommer selv til Norge og søker om asyl"
+  },
+  {
+    "question": "Hvor lenge kan introduksjonsprogrammet vare?",
+    "wrong_answers": [
+      "Alltid nøyaktig én måned",
+      "Minst fem og maksimalt ti år"
+    ],
+    "correct_answer": "Fra tre måneder til tre år"
+  },
+  {
+    "question": "Hvem skal tilby introduksjonsprogrammet til flyktninger?",
+    "wrong_answers": [
+      "Private banker",
+      "Universitetene"
+    ],
+    "correct_answer": "Kommunene"
+  },
+  {
+    "question": "Hva er gjennomsnittsalderen ved første ekteskap i Norge?",
+    "wrong_answers": [
+      "Mellom 18 og 20 år",
+      "Over 60 år"
+    ],
+    "correct_answer": "Mellom 30 og 40 år"
+  },
+  {
+    "question": "Omtrent hvor mange par gifter seg i Norge hvert år?",
+    "wrong_answers": [
+      "2 000",
+      "200 000"
+    ],
+    "correct_answer": "20 000"
+  },
+  {
+    "question": "Omtrent hvor stor andel av ekteskapene ender med skilsmisse?",
+    "wrong_answers": [
+      "5 prosent",
+      "90 prosent"
+    ],
+    "correct_answer": "40 prosent"
+  },
+  {
+    "question": "Når kan en person få skilsmisse uten først å være separert i ett år?",
+    "wrong_answers": [
+      "Når ektefellene har forskjellig arbeidstid",
+      "Når familien ønsker å flytte"
+    ],
+    "correct_answer": "Når ekteskapet ble inngått med tvang eller det har vært vold"
+  },
+  {
+    "question": "Hvilket ansvar har foreldrene for barnet etter en skilsmisse?",
+    "wrong_answers": [
+      "Bare moren har ansvar for barnet",
+      "Foreldrene mister automatisk kontakten med barnet"
+    ],
+    "correct_answer": "Begge har rett og plikt til å ta vare på barnet"
+  },
+  {
+    "question": "Har barn rett til kontakt med begge foreldrene når foreldrene bor hver for seg?",
+    "wrong_answers": [
+      "Nei, barnet kan bare ha kontakt med den forelderen det bor hos",
+      "Bare hvis barnet er over 18 år"
+    ],
+    "correct_answer": "Ja, barnet har rett til kontakt med begge"
+  },
+  {
+    "question": "Hvem er ansvarlig for at barn møter på grunnskolen?",
+    "wrong_answers": [
+      "Barnets venner",
+      "Den lokale idrettsklubben"
+    ],
+    "correct_answer": "Foreldrene"
+  },
+  {
+    "question": "Hva står sentralt i en individualistisk kultur?",
+    "wrong_answers": [
+      "At gruppen alltid bestemmer over den enkelte",
+      "At lydighet er viktigere enn selvstendighet"
+    ],
+    "correct_answer": "Individets selvstendighet og likeverd"
+  },
+  {
+    "question": "Hva står sentralt i en kollektivistisk kultur?",
+    "wrong_answers": [
+      "At enkeltmennesket alltid er viktigere enn gruppen",
+      "At familieforhold har liten betydning"
+    ],
+    "correct_answer": "Lydighet, respekt og gode relasjoner i gruppen"
+  },
+  {
+    "question": "Har ansatte i barnevernet taushetsplikt?",
+    "wrong_answers": [
+      "Nei, de kan dele alle opplysninger offentlig",
+      "Bare når barnet har fylt 18 år"
+    ],
+    "correct_answer": "Ja, de har taushetsplikt"
+  },
+  {
+    "question": "Hvor finnes det barnevernskontor i Norge?",
+    "wrong_answers": [
+      "Bare i Oslo",
+      "Bare i de største fylkene"
+    ],
+    "correct_answer": "I alle kommuner"
+  },
+  {
+    "question": "Hva er en sosial arena?",
+    "wrong_answers": [
+      "Et kontor der man søker om pass",
+      "Et sted der bare politikere kan møtes"
+    ],
+    "correct_answer": "Et sted der mennesker møtes og tilbringer tid sammen"
+  },
+  {
+    "question": "Er frivillig arbeid vanligvis en fulltidsjobb?",
+    "wrong_answers": [
+      "Ja, alle frivillige arbeider fulltid",
+      "Ja, og staten fastsetter lønnen"
+    ],
+    "correct_answer": "Nei, frivillig arbeid gjøres ikke på fulltid"
+  },
+  {
+    "question": "Hvordan utviklet valgdeltakelsen blant de yngste velgerne seg fra 2007 til 2011?",
+    "wrong_answers": [
+      "Den sank med mer enn 20 prosent",
+      "Den var helt uendret"
+    ],
+    "correct_answer": "Den økte med mer enn 10 prosent"
+  },
+  {
+    "question": "Hvilke sykdommer døde mange nordmenn av tidligere på grunn av fattigdom?",
+    "wrong_answers": [
+      "Allergi og migrene",
+      "Kun arvelige sykdommer"
+    ],
+    "correct_answer": "Blant annet underernæring og tuberkulose"
+  },
+  {
+    "question": "Hvilket helseproblem er vanligere blant enkelte innvandrere?",
+    "wrong_answers": [
+      "For høyt nivå av vitamin D",
+      "Bedre tannhelse enn resten av befolkningen"
+    ],
+    "correct_answer": "Mangel på vitamin D"
+  },
+  {
+    "question": "Hva skjer ofte når et barn er innlagt på sykehus?",
+    "wrong_answers": [
+      "Foreldrene får ikke besøke barnet",
+      "Barnet må alltid være alene"
+    ],
+    "correct_answer": "En av foreldrene bor ofte på sykehuset sammen med barnet"
+  },
+  {
+    "question": "Når kan et barn selv bestemme om foreldrene skal få tilgang til barnets helseopplysninger?",
+    "wrong_answers": [
+      "Fra barnet fyller 10 år",
+      "Først når barnet fyller 25 år"
+    ],
+    "correct_answer": "Fra barnet fyller 16 år"
+  },
+  {
+    "question": "Hva betyr ordet demokrati opprinnelig?",
+    "wrong_answers": [
+      "Kongestyre",
+      "Dommerstyre"
+    ],
+    "correct_answer": "Folkestyre"
+  },
+  {
+    "question": "Hva skal flertallet gjøre med mindretallets meninger i et demokrati?",
+    "wrong_answers": [
+      "Forby dem",
+      "Alltid ignorere dem"
+    ],
+    "correct_answer": "Ta hensyn til dem"
+  },
+  {
+    "question": "Hva er stemmerettsalderen i Norge?",
+    "wrong_answers": [
+      "16 år",
+      "21 år"
+    ],
+    "correct_answer": "18 år"
+  },
+  {
+    "question": "Hva kreves for å stemme ved stortingsvalg?",
+    "wrong_answers": [
+      "At man eier en bolig i Norge",
+      "At man har bodd i Norge i minst én måned"
+    ],
+    "correct_answer": "At man er norsk statsborger"
+  },
+  {
+    "question": "Hvor lenge må en utenlandsk statsborger vanligvis ha bodd i Norge for å stemme ved kommune- og fylkestingsvalg?",
+    "wrong_answers": [
+      "Tre måneder",
+      "Ti år"
+    ],
+    "correct_answer": "De siste tre årene før valget"
+  },
+  {
+    "question": "Hvem har rett til et forsvar dersom de blir tiltalt for en forbrytelse?",
+    "wrong_answers": [
+      "Bare personer som allerede er frikjent",
+      "Bare norske statsborgere"
+    ],
+    "correct_answer": "Alle tiltalte"
+  },
+  {
+    "question": "Fra hvilken alder kan en person selv melde seg inn i eller ut av et tros- eller livssynssamfunn?",
+    "wrong_answers": [
+      "Fra fylte 12 år",
+      "Fra fylte 21 år"
+    ],
+    "correct_answer": "Fra fylte 15 år"
+  },
+  {
+    "question": "Kan publikum være til stede og høre politiske debatter på Stortinget?",
+    "wrong_answers": [
+      "Nei, alle debatter er hemmelige",
+      "Ja, og publikum kan avbryte representantene"
+    ],
+    "correct_answer": "Ja, men publikum kan ikke uttale seg i debatten"
+  },
+  {
+    "question": "Hvem setter de politiske vedtakene ut i livet i staten, fylkeskommunene og kommunene?",
+    "wrong_answers": [
+      "Bare kongen",
+      "Tilfeldig utvalgte innbyggere"
+    ],
+    "correct_answer": "Byråkratene og de andre offentlig ansatte"
+  },
+  {
+    "question": "Når leverte Brundtlandkommisjonen rapporten som gjorde begrepet bærekraftig utvikling kjent?",
+    "wrong_answers": [
+      "1945",
+      "2015"
+    ],
+    "correct_answer": "1987"
+  },
+  {
+    "question": "Hva er de to offisielle norske skriftspråkene?",
+    "wrong_answers": [
+      "Norsk og samisk",
+      "Norsk og engelsk"
+    ],
+    "correct_answer": "Bokmål og nynorsk"
+  },
+  {
+    "question": "Hvilke land har Norge landegrense mot?",
+    "wrong_answers": [
+      "Danmark, Tyskland og Sverige",
+      "Island, Finland og Danmark"
+    ],
+    "correct_answer": "Sverige, Finland og Russland"
+  },
+  {
+    "question": "Hvor stor andel av Norges befolkning bor langs kysten?",
+    "wrong_answers": [
+      "Omtrent 10 prosent",
+      "Omtrent 40 prosent"
+    ],
+    "correct_answer": "Omtrent 75 prosent"
+  },
+  {
+    "question": "Hvor stor andel av Norges befolkning bor på Østlandet?",
+    "wrong_answers": [
+      "Omtrent 10 prosent",
+      "Omtrent 90 prosent"
+    ],
+    "correct_answer": "Omtrent 50 prosent"
+  },
+  {
+    "question": "Hva heter Norges største innsjø?",
+    "wrong_answers": [
+      "Glomma",
+      "Sognefjorden"
+    ],
+    "correct_answer": "Mjøsa"
+  },
+  {
+    "question": "Hva heter Norges lengste elv?",
+    "wrong_answers": [
+      "Mjøsa",
+      "Jostedalsbreen"
+    ],
+    "correct_answer": "Glomma"
+  },
+  {
+    "question": "Hva heter Norges største isbre?",
+    "wrong_answers": [
+      "Galdhøpiggen",
+      "Hardangervidda"
+    ],
+    "correct_answer": "Jostedalsbreen"
+  },
+  {
+    "question": "Hva heter Norges lengste fjord?",
+    "wrong_answers": [
+      "Oslofjorden",
+      "Trondheimsfjorden"
+    ],
+    "correct_answer": "Sognefjorden"
+  },
+  {
+    "question": "Hva heter Norges høyeste fjell?",
+    "wrong_answers": [
+      "Mjøsa",
+      "Lindesnes"
+    ],
+    "correct_answer": "Galdhøpiggen"
+  },
+  {
+    "question": "Omtrent hvor stor del av Norges landareal består av fjell og vidder?",
+    "wrong_answers": [
+      "3 prosent",
+      "20 prosent"
+    ],
+    "correct_answer": "50 prosent"
+  },
+  {
+    "question": "Når er det som hovedregel forbudt å tenne bål i eller nær skogen?",
+    "wrong_answers": [
+      "Fra 1 januar til 1 mars",
+      "Fra 1 oktober til 31 desember"
+    ],
+    "correct_answer": "Fra 15 april til 15 september"
+  },
+  {
+    "question": "Hvor langt fra hus og hytter må man vanligvis være når man telter?",
+    "wrong_answers": [
+      "Minst 20 meter",
+      "Minst én kilometer"
+    ],
+    "correct_answer": "Minst 150 meter"
+  },
+  {
+    "question": "Hva er et eksempel på utmark?",
+    "wrong_answers": [
+      "En privat hage",
+      "En dyrket åker"
+    ],
+    "correct_answer": "Skog, fjell eller myr"
+  },
+  {
+    "question": "Hva er et eksempel på en fornybar ressurs?",
+    "wrong_answers": [
+      "Olje",
+      "Naturgass"
+    ],
+    "correct_answer": "Vind"
+  },
+  {
+    "question": "Hva betyr gjenbruk?",
+    "wrong_answers": [
+      "Å kaste brukbare ting i restavfallet",
+      "Å bryte et produkt ned til råmaterialer"
+    ],
+    "correct_answer": "At andre bruker ting vi ikke lenger trenger"
+  },
+  {
+    "question": "Hvor mye avfall kaster hver person i Norge i gjennomsnitt hvert år?",
+    "wrong_answers": [
+      "Mindre enn 20 kilo",
+      "Mer enn 2 000 kilo"
+    ],
+    "correct_answer": "Mer enn 400 kilo"
+  },
+  {
+    "question": "Hvor stor del av maten som produseres i verden, blir kastet?",
+    "wrong_answers": [
+      "Omtrent én prosent",
+      "Omtrent tre firedeler"
+    ],
+    "correct_answer": "Omtrent en tredel"
+  },
+  {
+    "question": "Hva er den største kilden til klimagassutslipp i Norge?",
+    "wrong_answers": [
+      "Biblioteker og skoler",
+      "Frivillige organisasjoner"
+    ],
+    "correct_answer": "Olje- og gassvirksomheten"
+  },
+  {
+    "question": "Hva var spesielt med antallet registrerte biler i Norge i 2024?",
+    "wrong_answers": [
+      "Alle bensinbiler var forbudt",
+      "Det fantes ingen elektriske biler"
+    ],
+    "correct_answer": "Det var flere elbiler enn bensin- og dieselbiler"
+  },
+  {
+    "question": "Hva kjennetegner et sekulært samfunn?",
+    "wrong_answers": [
+      "Samfunnet styres av religiøse ledere",
+      "Alle innbyggere må tilhøre samme religion"
+    ],
+    "correct_answer": "Religion har ikke en dominerende rolle i styringen av samfunnet"
+  },
+  {
+    "question": "Fram til hvilket år var protestantismen Norges statsreligion?",
+    "wrong_answers": [
+      "1814",
+      "1989"
+    ],
+    "correct_answer": "2012"
+  },
+  {
+    "question": "Når ble det lovlig å melde seg ut av statskirken?",
+    "wrong_answers": [
+      "1700",
+      "1945"
+    ],
+    "correct_answer": "1845"
+  },
+  {
+    "question": "Når ble det lovlig å opprette ikke-kristne trossamfunn i Norge?",
+    "wrong_answers": [
+      "1750",
+      "1950"
+    ],
+    "correct_answer": "1850"
+  },
+  {
+    "question": "Omtrent hvor stor andel av befolkningen er medlem av Den norske kirke?",
+    "wrong_answers": [
+      "10 prosent",
+      "100 prosent"
+    ],
+    "correct_answer": "70 prosent"
+  },
+  {
+    "question": "Hva betyr likhet som en verdi i det norske samfunnet?",
+    "wrong_answers": [
+      "At alle må ha samme yrke",
+      "At alle må mene det samme"
+    ],
+    "correct_answer": "At alle mennesker har samme verdi"
+  },
+  {
+    "question": "Hvor stor andel av ledere i Norge er menn?",
+    "wrong_answers": [
+      "Omtrent én av ti",
+      "Alle ledere"
+    ],
+    "correct_answer": "Omtrent to av tre"
+  },
+  {
+    "question": "Hvor stor andel av arbeidstakerne i Norge er kvinner?",
+    "wrong_answers": [
+      "Omtrent 15 prosent",
+      "Omtrent 80 prosent"
+    ],
+    "correct_answer": "Omtrent 47 prosent"
+  },
+  {
+    "question": "Hvor stor andel av befolkningen er født i utlandet eller har foreldre som er født i utlandet?",
+    "wrong_answers": [
+      "Omtrent 2 prosent",
+      "Omtrent 60 prosent"
+    ],
+    "correct_answer": "Omtrent 20 prosent"
+  },
+  {
+    "question": "Hvor bor de fleste innvandrerne i Norge?",
+    "wrong_answers": [
+      "På ubebodde øyer",
+      "Bare i små jordbrukskommuner"
+    ],
+    "correct_answer": "I byene"
+  },
+  {
+    "question": "Omtrent hvor stor andel av innvandrerne har norsk statsborgerskap?",
+    "wrong_answers": [
+      "Omtrent 5 prosent",
+      "Omtrent 95 prosent"
+    ],
+    "correct_answer": "Omtrent 50 prosent"
+  },
+  {
+    "question": "Hvilken befolkningsgruppe regnes som den eldste i Norge?",
+    "wrong_answers": [
+      "Danskene",
+      "Svenskene"
+    ],
+    "correct_answer": "Samene"
+  },
+  {
+    "question": "I hvilke land bor det tradisjonelt samer?",
+    "wrong_answers": [
+      "Norge, Danmark, Island og Tyskland",
+      "Norge, Storbritannia, Frankrike og Spania"
+    ],
+    "correct_answer": "Norge, Sverige, Finland og Russland"
+  },
+  {
+    "question": "Hva kalles samenes tradisjonelle drakt?",
+    "wrong_answers": [
+      "Bunadsskjorte",
+      "Kimono"
+    ],
+    "correct_answer": "Kofte"
+  },
+  {
+    "question": "Når ble det igjen tillatt å bruke samisk som språk i skolen?",
+    "wrong_answers": [
+      "1814",
+      "2009"
+    ],
+    "correct_answer": "1959"
+  },
+  {
+    "question": "Hvor ofte velges representantene til Sametinget?",
+    "wrong_answers": [
+      "Hvert år",
+      "Hvert tiende år"
+    ],
+    "correct_answer": "Hvert fjerde år"
+  },
+  {
+    "question": "Når begynte mennesker i Norge å drive med jordbruk?",
+    "wrong_answers": [
+      "Omtrent 400 år før vår tidsregning",
+      "Etter år 1900"
+    ],
+    "correct_answer": "Omtrent 4000 år før vår tidsregning"
+  },
+  {
+    "question": "Hva lærte menneskene å gjøre i bronsealderen?",
+    "wrong_answers": [
+      "Å produsere elektrisitet",
+      "Å bygge fabrikker"
+    ],
+    "correct_answer": "Å veve stoff av saueull"
+  },
+  {
+    "question": "Hvor fant menneskene i jernalderen malmen de brukte til å lage jern?",
+    "wrong_answers": [
+      "I havvann",
+      "På isbreene"
+    ],
+    "correct_answer": "I myrene"
+  },
+  {
+    "question": "Hvem ble ifølge tradisjonen konge over hele Norge i 872?",
+    "wrong_answers": [
+      "Olav Haraldsson",
+      "Haakon VII"
+    ],
+    "correct_answer": "Harald Hårfagre"
+  },
+  {
+    "question": "Når fant slaget på Stiklestad sted?",
+    "wrong_answers": [
+      "872",
+      "1814"
+    ],
+    "correct_answer": "1030"
+  },
+  {
+    "question": "Hvordan utviklet Norges befolkning seg mellom år 1000 og 1300?",
+    "wrong_answers": [
+      "Den falt fra 400 000 til 50 000",
+      "Den var helt uendret"
+    ],
+    "correct_answer": "Den økte fra omtrent 150 000 til 400 000"
+  },
+  {
+    "question": "Når gikk Norge inn i union med Danmark og Sverige?",
+    "wrong_answers": [
+      "1030",
+      "1905"
+    ],
+    "correct_answer": "1397"
+  },
+  {
+    "question": "Hvor lenge varte unionen mellom Danmark og Norge?",
+    "wrong_answers": [
+      "Til 1517",
+      "Til 1905"
+    ],
+    "correct_answer": "Til 1814"
+  },
+  {
+    "question": "Hvem utfordret den katolske kirkens makt under reformasjonen?",
+    "wrong_answers": [
+      "Ivar Aasen",
+      "Harald Hårfagre"
+    ],
+    "correct_answer": "Martin Luther"
+  },
+  {
+    "question": "Hvordan utviklet Ivar Aasen nynorsk?",
+    "wrong_answers": [
+      "Han oversatte svensk direkte til norsk",
+      "Han fant opp et språk uten å bruke norske ord"
+    ],
+    "correct_answer": "Han samlet ord og språkformer fra norske dialekter"
+  },
+  {
+    "question": "Hvem ble valgt til norsk konge etter unionsoppløsningen i 1905?",
+    "wrong_answers": [
+      "Karl Johan",
+      "Vidkun Quisling"
+    ],
+    "correct_answer": "Den danske prins Carl, som tok navnet Haakon VII"
+  },
+  {
+    "question": "Når vedtok Stortinget åtte timers arbeidsdag?",
+    "wrong_answers": [
+      "1814",
+      "1976"
+    ],
+    "correct_answer": "1919"
+  },
+  {
+    "question": "Hvilken rolle hadde Norge i første verdenskrig?",
+    "wrong_answers": [
+      "Norge kjempet på Tysklands side",
+      "Norge kjempet på Storbritannias side"
+    ],
+    "correct_answer": "Norge deltok ikke i krigen"
+  },
+  {
+    "question": "Når ble det første oljefunnet gjort i Nordsjøen?",
+    "wrong_answers": [
+      "1905",
+      "1999"
+    ],
+    "correct_answer": "1967"
+  },
+  {
+    "question": "Hvem beholdt eierskapet til de norske oljeressursene?",
+    "wrong_answers": [
+      "Utenlandske selskaper",
+      "Private grunneiere alene"
+    ],
+    "correct_answer": "Det offentlige"
+  }
+]
